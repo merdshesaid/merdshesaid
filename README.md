@@ -39,7 +39,7 @@
   ![Illustrator](https://img.shields.io/badge/-Illustrator-333333?style=flat&logo=adobe-illustrator)
   ![Photoshop](https://img.shields.io/badge/-Photoshop-333333?style=flat&logo=adobe-photoshop)
 
-<h3> 🤝🏻 &nbsp;Connect with Me </h3>
+<h3> 🤝🏻 &nbsp;Connect with Me <3</h3>
 
 <p align="center">
 <a href="https://www.merdlabs.xyz/"><img alt="Website" src="https://img.shields.io/badge/Website-www.merdlabs.xyz-blue?style=flat-square&logo=google-chrome"></a>
